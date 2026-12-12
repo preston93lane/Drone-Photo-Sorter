@@ -18,8 +18,15 @@ changes.
 
 ## Download & run (Windows)
 
-1. Go to the repo's **Releases** page and download `DronePitchSorter.exe`.
-2. Double-click it. You don't need Python, ExifTool or any folder setup.
+**Install it as an app (recommended):** download
+[`DronePitchSorterSetup.exe`](https://github.com/preston93lane/Drone-Photo-Sorter/releases/latest/download/DronePitchSorterSetup.exe)
+and run it. It adds **Drone Pitch Sorter** to the Start menu (plus an optional
+desktop shortcut), installs into your user folder (no admin rights, outside
+OneDrive), and uninstalls from **Settings → Apps**. It still updates itself.
+
+**Or run it without installing:** download `DronePitchSorter.exe` from the
+**Releases** page and double-click it. You don't need Python, ExifTool or any folder setup.
+
 3. Drag a flight folder onto the window (or click **Add folder…**), then click the blue **Copy/Move photos** button.
 
 Every push also builds the exe as a downloadable artifact on the **Actions** tab.
